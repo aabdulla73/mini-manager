@@ -1,0 +1,16 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mini Manager 1.0\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.miniManager.displayName"
+msgstr "Mini Manager"
+
+msgid "plugins.generic.miniManager.description"
+msgstr "Ten light tools for your journal. In place of six older plugins: related articles, keyword cloud, citation formats, reference links and a transparency card. And five more: a PDF reader in the article page, accessibility, highlights, Crossref readiness and affiliation suggestions. In English and Arabic. Once a week it sends its authors a count without the name of the journal; a button stops it."
+
+msgid "plugins.generic.miniManager.open"
+msgstr "Tools and settings"

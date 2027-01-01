@@ -1,0 +1,10 @@
+/* Mini Manager: the list of institutions under an affiliation field. */
+.miniRor{position:absolute;z-index:100000;box-sizing:border-box;max-width:calc(100vw - 16px);background:#fff;color:#1b2436;border:1px solid #c3cddb;border-radius:10px;box-shadow:0 8px 24px rgba(15,30,50,.18);overflow:hidden;font-size:14px;line-height:1.5;text-align:start}
+.miniRor[hidden]{display:none}
+.miniRor ul{list-style:none;margin:0;padding:0;max-height:330px;overflow:auto}
+.miniRor li{margin:0;padding:7px 12px;border-bottom:1px solid #eef1f5;cursor:pointer}
+.miniRor li:is(:hover,[aria-selected=true]){background:#eaf1fa}
+.miniRor b{display:block;color:#163a66;font-weight:600}
+.miniRor small{display:block;color:#56647a;font-size:12.5px}
+.miniRor p{margin:0;padding:6px 12px;background:#f7f9fb;color:#56647a;font-size:12px}
+.miniRor p.is-say{background:#fff;font-size:13.5px}

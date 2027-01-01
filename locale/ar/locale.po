@@ -1,0 +1,16 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mini Manager 1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.miniManager.displayName"
+msgstr "مني منجر"
+
+msgid "plugins.generic.miniManager.description"
+msgstr "عشر أدوات خفيفة لمجلتك. خمس بديلة عن ست إضافات قديمة: البحوث المقترحة، وسحابة الكلمات المفتاحية، وصيغ الاستشهاد، وروابط المصادر، وبطاقة الشفافية. وخمس أخرى: قارئ PDF في صفحة البحث، وإمكانية الوصول، وأبرز النتائج، وجاهزية Crossref، واقتراح اسم المؤسسة. بالعربية والإنكليزية. وترسل إلى مطوّريها مرة في الأسبوع عدًّا بلا اسم المجلة، وزر واحد يوقفه."
+
+msgid "plugins.generic.miniManager.open"
+msgstr "الأدوات والإعدادات"

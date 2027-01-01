@@ -1,0 +1,556 @@
+# The small pictures of the tools of the full manager, drawn by classes/Preview.php. Every name and number is invented.
+# Copyright (c) 2026 Aziz I. Abdulla. Distributed under the GNU GPL v3. For full terms see the file LICENSE.
+# @tool, then its parts from top to bottom. English = Arabic. T tiles, H heading, C columns, B bars, R rows (name | line | mark), G rings, S talk, P paper, M merge, K steps, Q text, A button.
+
+@security
+T 58,410 : files looked at = ملفات فُحصت | 1 : set aside = معزول : warn
+R Program files of OJS = ملفات OJS البرمجية | | clean
+R Plugins and themes = الإضافات والثيمات | | clean
+R Upload folders = مجلدات الرفع | One file in quarantine = ملف واحد في الحجر | restore = استعادة *navy
+@intrusion_trace
+K +Traces = الأثر | +Entry = المدخل | >Accounts = الحسابات | -Clean-up = التنظيف
+R Sign-in from a new country = دخول من بلد جديد | 3 March, 02:14 = 3 آذار، 02:14 | look = راجعه *warn
+R Account of the editor = حساب المحرر | New password asked for = طُلبت كلمة مرور جديدة | done
+@intrusion_prevention
+H Before an important action = قبل كل إجراء مهم
+R Second step at sign-in = خطوة ثانية عند الدخول | | on
+R Code before a plugin is installed = رمز قبل تنصيب إضافة | | on
+R New manager account = حساب إداري جديد | Mail to the owner = بريد إلى صاحب الموقع | on
+@ip_blocker
+T 27 : blocked = محظورًا : bad | 4,180 : requests stopped = طلبًا أُوقف : ok
+R 203.0.113.24 | 60 sign-in attempts = 60 محاولة دخول | 7 days = 7 أيام *bad
+R 198.51.100.7 | Too many pages a minute = صفحات كثيرة في الدقيقة | 24 h = 24 ساعة *warn
+@admin_accounts
+H Who can manage the site = من يستطيع إدارة الموقع
+R Huda Karim = هدى كريم | Site administrator, today = مديرة الموقع، اليوم | known = معروف *ok
+R Omar Salim = عمر سالم | Journal manager, 3 days ago = مدير المجلة، قبل 3 أيام | known = معروف *ok
+R Old account = حساب قديم | Last sign-in in 2023 = آخر دخول عام 2023 | close it? = تغلقه؟ *warn
+@log_keep
+T 8 : copies a day = نسخ يوميًا | 90 : days kept = يومًا مدة الحفظ : ok
+R Visits = الزيارات | Copied at 12:00 = نُسخت 12:00 | safe
+R Sign-ins = عمليات الدخول | Copied at 12:00 = نُسخت 12:00 | safe
+@shared_warning
+S it A journal found a harmful file. Is it here too? = وجدت مجلة ملفًا ضارًا. هل هو عندك أيضًا؟
+R Your site = موقعك | 58,410 files compared = قورنت 58,410 ملفات | not found = غير موجود *ok
+@file_guard
+T 12,604 : program files = ملفات برمجية | 0 : changed today = تغيّر اليوم : ok
+R Last look = آخر فحص | Today, 03:00 = اليوم، 03:00 | as they were = كما هي *ok
+R When one changes = عند أي تغيير | A mail within the hour = بريد خلال ساعة | on
+@plugin_origins
+H Each plugin beside its original = كل إضافة بجانب أصلها
+R Keyword Cloud | 14 of 14 files = 14 من 14 ملفًا | the same = مطابقة *ok
+R Custom Block | 9 of 9 files = 9 من 9 ملفات | the same = مطابقة *ok
+R Language Toggle | 1 file differs = ملف واحد مختلف | show = اعرضه *warn
+@access
+H OJS is down? You can still sign in = تعطّل OJS؟ ما زلت تستطيع الدخول
+R 1. Emergency password = 1. كلمة الطوارئ | ••••••••• | right = صحيحة *ok
+R 2. Code from your telephone = 2. رمز من هاتفك | 4 1 7 · · · | now = الآن *navy
+@hardening
+R Security headers = ترويسات الأمان | | on
+R No PHP in upload folders = منع PHP في مجلدات الرفع | | on
+R Copy of the former settings = نسخة من الإعدادات السابقة | Made before the change = أُخذت قبل التغيير | undo = تراجع *navy
+@file_types
+H What authors may upload = ما يستطيع المؤلف رفعه
+R PDF, DOCX, DOC | Manuscripts = المخطوطات | allowed = مسموح *ok
+R PNG, JPG, TIF | Figures = الأشكال | allowed = مسموح *ok
+R PHP, EXE, HTML | Programs = البرامج | refused = مرفوض *bad
+@anti_spam
+T 1,240 : fake accounts = حسابًا وهميًا : bad | 386 : real readers kept = قارئًا حقيقيًا بقوا : ok
+Q Never signed in, never confirmed their mail, no papers and no reviews. = لم يدخلوا قط، ولم يؤكدوا بريدهم، ولا بحوث لهم ولا تحكيم.
+A Delete the fake ones = احذف الوهمية
+@ojs_security
+H Sign-in page this week = صفحة الدخول هذا الأسبوع
+C Sat:210 Sun:184 Mon:96 Tue:41 Wed:12 Thu:6 = السبت الأحد الاثنين الثلاثاء الأربعاء الخميس
+Q Robots give up: attempts that were stopped = الروبوتات تتراجع: المحاولات التي أُوقفت
+
+@full_check
+T 18 : checks = فحصًا | 15 : fine = سليمة : ok | 3 : to look at = للمراجعة : warn
+R 1. Scheduled tasks do not run = 1. المهام المجدولة لا تعمل | | first = أولًا *bad
+R 2. Two plugins are old = 2. إضافتان قديمتان | | then = ثانيًا *warn
+@health
+B Files of OJS 3.5.0.7 = ملفات OJS 3.5.0.7 : 100 : ok
+R Missing files = ملفات ناقصة | 2, taken from the official release = ملفان من الإصدار الرسمي | repaired = أُصلحت *ok
+R Foreign files = ملفات غريبة | | none = لا شيء *ok
+@home
+T 91 : health = الصحة : ok | 0 : urgent = عاجل : ok | 2 : to look at = للمراجعة : warn
+R Last backup = آخر نسخة احتياطية | Today, 03:00 = اليوم، 03:00 | fine
+R Updates = التحديثات | OJS 3.5.0.7 | fine
+R Speed = السرعة | 0.4 s | fine
+@score
+G Security = الأمان:94:ok | Backups = النسخ:100:ok | Speed = السرعة:78:warn
+R Site health score = درجة صحة الموقع | +6 when OPcache is on = +6 عند تشغيل OPcache | 91 / 100 *ok
+@setup
+K +Journal = المجلة | +Mail = البريد | +Backup = النسخ | >Tasks = المهام | -Theme = الثيم
+Q Step 4 of 10: scheduled tasks. Here is the line for your hosting, ready to copy. = الخطوة 4 من 10: المهام المجدولة. هذا سطرها لاستضافتك جاهز للنسخ.
+A Done, go on = تم، التالي
+@perf
+H Time to open an article = زمن فتح صفحة البحث
+T 3.1 s : before = قبل : bad | 0.5 s : after = بعد : ok
+R An old plugin searches the archive = إضافة قديمة تبحث في الأرشيف | +2.6 s at every visit = +2.6 ث في كل زيارة | turn off = أوقفها *warn
+@plugin_switch
+H Works even when OJS does not open = يعمل حتى لو لم يُفتح OJS
+R Google Analytics | Generic = عامة | on
+R Web Feed | Generic = عامة | on
+R Broken plugin = إضافة معطوبة | It stopped the site = أوقفت الموقع | off
+@diag
+Q 500: the page of submissions does not open = 500: صفحة الطلبات لا تُفتح
+R Cause = السبب | A plugin made for OJS 3.3 = إضافة لإصدار OJS 3.3 | found = عُرف *ok
+R Cure = العلاج | Turn it off, take the new version = أوقفها وخذ الإصدار الجديد | repair = أصلح *navy
+@space
+H 4.3 GB can be freed = يمكن تحرير 4.3 غيغابايت
+B Old backups = نسخ قديمة : 61 : navy
+B Cache and logs = الكاش والسجلات : 27 : navy
+B Unfinished uploads = رفع لم يكتمل : 12 : navy
+@maint
+P We will be back at 22:00 = نعود الساعة 22:00 | The journal is being updated. Your papers are safe. = تُحدَّث المجلة الآن. بحوثك محفوظة. | Sample Journal = المجلة النموذجية | Friday 20:00 to 22:00 = الجمعة من 20:00 إلى 22:00
+@journal_files
+T 2,318 : files listed = ملفًا مسجّلًا | 2,315 : on the disk = على القرص : ok | 3 : missing = مفقودة : bad
+R Article 214, PDF = البحث 214، ملف PDF | In the backup of May = في نسخة أيار | bring back = أعده *navy
+@content_clean
+H About the journal = عن المجلة
+R Before = قبل | Coloured boxes, 4 kinds of letters = مربعات ملونة وأربعة خطوط | old theme = ثيم قديم *warn
+R After = بعد | One clear text, nothing lost = نص واحد واضح دون فقدان شيء | clean
+@settings_undo
+R Theme colours = ألوان الثيم | Today, 14:20 = اليوم، 14:20 | undo = تراجع *navy
+R Mail server = خادم البريد | Yesterday = أمس | undo = تراجع *navy
+R Review deadlines = مواعيد التحكيم | 12 May = 12 أيار | undo = تراجع *navy
+@continuity
+R Certificate of the site = شهادة الموقع | Valid for 71 days = صالحة 71 يومًا | fine
+R Room on the disk = مساحة القرص | 38% free = 38% متاحة | fine
+R Domain name = اسم النطاق | Ends in 20 days, a mail was sent = ينتهي خلال 20 يومًا، أُرسل بريد | renew = جدّده *warn
+@activity
+R Theme changed = تغيّر الثيم | Huda Karim, 10:05 = هدى كريم، 10:05 | settings = إعدادات *navy
+R Backup made = أُخذت نسخة احتياطية | By itself, 03:00 = تلقائيًا، 03:00 | backup = نسخ *ok
+R Plugin turned off = أُوقفت إضافة | Omar Salim, yesterday = عمر سالم، أمس | plugins = إضافات *navy
+@bg_jobs
+T 0 : waiting = منتظرة : ok | 214 : done today = أُنجزت اليوم
+B Mails to readers = رسائل القرّاء : 100 : ok
+B Search index = فهرس البحث : 84 : navy
+Q No cron on your hosting? The manager runs them. = لا cron في استضافتك؟ المدير يشغّلها.
+
+@update
+K +Check = فحص | +Backup = نسخة | +Update = تحديث | >Test = اختبار | -Open = فتح
+R From 3.4.0.13 to 3.5.0.7 = من 3.4.0.13 إلى 3.5.0.7 | 11 minutes = 11 دقيقة | going on = جارٍ *navy
+R The former version = الإصدار السابق | Kept, one click away = محفوظ، بضغطة واحدة | go back = عُد إليه *warn
+@backup
+R Today, 03:00 = اليوم، 03:00 | Database and code, 412 MB = القاعدة والكود، 412 MB | restore = استعادة *navy
+R Yesterday, 03:00 = أمس، 03:00 | Database and code, 411 MB = القاعدة والكود، 411 MB | restore = استعادة *navy
+R Before the update = قبل التحديث | Kept for good = محفوظة دائمًا | restore = استعادة *navy
+@move_site
+M Former hosting = الاستضافة السابقة | journal.example.org | 6 files, 5.1 GB = 6 ملفات، 5.1 GB | Each with its fingerprint = لكل ملف بصمة | New hosting = الاستضافة الجديدة | The same site, checked = الموقع نفسه بعد فحصه
+@former_site
+H 14 days after the move = بعد النقل بـ 14 يومًا
+R New site works = الموقع الجديد يعمل | | checked = فُحص *ok
+R Personal data on the former host = بيانات شخصية في السابقة | 5.1 GB | removed = أُزيلت *ok
+R Visitors of the old address = زوار العنوان القديم | | sent on = يُحوَّلون *ok
+@new_site
+K +Hosting = الاستضافة | +Database = القاعدة | >OJS 3.5 | -Journal = المجلة
+R Start empty = ابدأ من جديد | A new OJS in Arabic and English = OJS جديد بالعربية والإنكليزية | choose = اختر *navy
+R Take in a moved site = استقبل موقعًا منقولًا | From its full copy = من نسخته الكاملة | choose = اختر *navy
+@rehearsal
+H Tried on a copy, the site stays open = تجربة على نسخة، والموقع مفتوح
+R Articles = البحوث | 1,204 before, 1,204 after = 1,204 قبل و1,204 بعد | the same = مطابقة *ok
+R Users = المستخدمون | 3,870 before, 3,870 after = 3,870 قبل و3,870 بعد | the same = مطابقة *ok
+R Time needed = الوقت اللازم | | 9 min = 9 دقائق *navy
+@offsite_restore
+K +Choose = اختيار | +Check = فحص | >Restore = استعادة | -Open = فتح
+B Database = قاعدة البيانات : 100 : ok
+B Files of the journal = ملفات المجلة : 64 : navy
+@offsite
+R Google Drive | Every night, encrypted = كل ليلة، مشفّرة | sent = أُرسلت *ok
+R Amazon S3 | Every week, encrypted = كل أسبوع، مشفّرة | sent = أُرسلت *ok
+R FTP | Every month = كل شهر | 12 June = 12 حزيران *navy
+@mupd
+R New version of OJS Manager = إصدار جديد من المدير | Signed, and the signature is right = موقّع، والتوقيع صحيح | ready = جاهز *ok
+Q A backup is made first, and the former version stays at hand. = تؤخذ نسخة أولًا، ويبقى الإصدار السابق في متناولك.
+A Install = نصّب
+@fleet
+S it May we clear the cache of your site? = هل تسمح بتفريغ كاش موقعك؟
+S me Yes, this once = نعم، هذه المرة
+R What they may do = المسموح لهم به | 6 actions, you choose = 6 إجراءات تختارها أنت | yours = قرارك *ok
+@repair_plans
+K +Proposed = مقترحة | >You agree = موافقتك | -Repair = إصلاح | -Report = تقرير
+R 1. Turn off an old plugin = 1. إيقاف إضافة قديمة | | agree = أوافق *ok
+R 2. Repair two files = 2. إصلاح ملفين | | agree = أوافق *ok
+
+@cpanel
+R Scheduled tasks (cron) = المهام المجدولة (cron) | Every 15 minutes = كل 15 دقيقة | set = ضُبطت *ok
+R PHP 8.2 | 512 MB | set = ضُبط *ok
+B Memory used = الذاكرة المستعملة : 41 : ok
+B Disk used = القرص المستعمل : 62 : navy
+
+@themes
+H Four themes for readers = أربعة ثيمات للقرّاء
+R Professional A | For science and medicine = للعلوم والطب | in use = مستعمل *ok
+R Professional B | For large archives = للأرشيف الكبير | preview = معاينة *navy
+R Professional C, D | For humanities and law = للآداب والقانون | preview = معاينة *navy
+@board
+R Dr. Huda Karim = د. هدى كريم | Editor-in-chief, Coastal University = رئيسة التحرير، جامعة الساحل | ORCID *ok
+R Dr. Omar Salim = د. عمر سالم | Section editor, River College = محرر قسم، كلية النهر | Scopus *navy
+R Dr. Lina Adel = د. لينا عادل | Editor, Hill University = محررة، جامعة التل | Scholar *navy
+@admin_theme
+T 14 : active = نشطة | 5 : in review = قيد التحكيم : gold | 3 : ready = جاهزة : ok
+R Colours = الألوان | Navy and gold = كحلي وذهبي | chosen = مختارة *ok
+R Arabic letters = الخط العربي | Larger by one step = أكبر بدرجة | on
+@brand
+M OJS Manager | Our name = اسمنا | Blue bulb = مصباح أزرق | Our mark = شعارنا | River Press Tools = أدوات دار النهر | Your name and mark everywhere = اسمك وشعارك في كل مكان
+
+@indexing
+G DOAJ:92:ok | Scopus:81:ok | WoS ESCI:68:warn
+R Ethics policy = سياسة الأخلاقيات | | found = موجودة *ok
+R ORCID of the authors = معرّفات ORCID للمؤلفين | | 9 missing = ينقص 9 *warn
+@doi_doctor
+T 148 : articles = بحثًا | 146 : registered = مسجّلًا : ok | 2 : to repair = للإصلاح : warn
+B Abstracts at Crossref = الملخصات في Crossref : 97 : ok
+B References at Crossref = المصادر في Crossref : 88 : ok
+B ORCID : 64 : warn
+@retract_watch
+H 312 references checked = فُحص 312 مرجعًا
+R Water filters of river sand = مرشحات الماء من رمل الأنهار | Reference 14 was retracted in 2025 = المرجع 14 سُحب عام 2025 | retracted = مسحوب *bad
+R Reading habits of students = عادات القراءة عند الطلبة | Reference 6 has a correction = للمرجع 6 تصحيح منشور | corrected = مصحَّح *warn
+R Rain and the quality of wells = المطر ونوعية مياه الآبار | 28 references = 28 مرجعًا | fine
+@mail_doctor
+H Why do mails land in spam? = لماذا تصل الرسائل إلى المزعج؟
+R SPF | | right = صحيح *ok
+R DKIM | | right = صحيح *ok
+R DMARC | The line to add is ready to copy = السطر المطلوب جاهز للنسخ | missing = ناقص *warn
+@mail_setup
+R Server = الخادم | smtp.example.org | right = صحيح *ok
+R Port and encryption = المنفذ والتشفير | 587, TLS | right = صحيح *ok
+R Trial mail = رسالة تجريبية | Arrived after 2 seconds = وصلت بعد ثانيتين | arrived = وصلت *ok
+A Save = احفظ
+@preservation
+R Backup on another server = نسخة على خادم آخر | | yes
+R Articles in an open archive = البحوث في أرشيف مفتوح | 148 of 148 = 148 من 148 | yes
+R PKP Preservation Network | | joined = مشتركة *ok
+R A trial restore = تجربة استعادة | In March = في آذار | passed = نجحت *ok
+@privacy_centre
+R Crossref | Titles, authors, DOI = العناوين والمؤلفون وDOI | on
+R ORCID | The author's name and number = اسم المؤلف ورقمه | on
+R Google Analytics | Visits of the pages = زيارات الصفحات | stop = أوقفها *warn
+@cite
+T 148 : articles = بحثًا | 612 : citations = استشهادًا : ok | 11 : h-index = مؤشر h : gold
+H Citations by year = الاستشهادات حسب السنة
+C 2021:38 2022:67 2023:104 2024:131 2025:149 2026:123
+
+@quick_publish
+K +PDF | >Look over = مراجعة | -Issue = العدد | -Publish = نشر
+R Title = العنوان | Water filters of river sand = مرشحات الماء من رمل الأنهار | read = قُرئ *ok
+R Authors = المؤلفون | 3, with their affiliations = 3 مع انتماءاتهم | read = قُرئ *ok
+R References = المصادر | | 28 *ok
+@fulltext_html
+M Word | manuscript.docx | Figures = الأشكال | 6, in their places = 6 في أماكنها | HTML + JATS | For readers and for archives = للقرّاء وللأرشيفات
+@typeset
+P Water filters of river sand = مرشحات الماء من رمل الأنهار | Abstract. Two columns, the letters and the head line of the journal, tables in their places. = الملخص. عمودان، بخط المجلة وترويستها، والجداول في أماكنها. | Huda Karim, Omar Salim = هدى كريم، عمر سالم | Journal template, 12 pages = قالب المجلة، 12 صفحة
+@issue_book
+P Vol. 12, No. 2 (2026) = المجلد 12، العدد 2 (2026) | Cover, contents, 14 articles = غلاف وفهرس و14 بحثًا | Sample Journal = المجلة النموذجية | Pages 1 to 214, one PDF = الصفحات 1 إلى 214، ملف واحد
+@styled_pdf
+P Reading habits of students = عادات القراءة عند الطلبة | Received 4 January, accepted 20 March, published 1 April 2026 = استُلم 4 كانون الثاني، قُبل 20 آذار، نُشر 1 نيسان 2026 | Lina Adel = لينا عادل | DOI 10.5555/demo.2026.14
+@pub_cert
+P Certificate of publication = شهادة نشر | The article “Rain and the quality of wells” was published in Vol. 12, No. 2 = نُشر بحث «المطر ونوعية مياه الآبار» في المجلد 12، العدد 2 | Dr. Omar Salim = د. عمر سالم | Code to verify: DEMO-2026-0014 = رمز التحقق: DEMO-2026-0014
+@pub_check
+H Vol. 12, No. 2: 14 articles = المجلد 12، العدد 2: 14 بحثًا
+R Titles and abstracts = العناوين والملخصات | | fine
+R Files open = الملفات تُفتح | | fine
+R Keywords = الكلمات المفتاحية | Article 9 has none = البحث 9 بلا كلمات | 1 missing = ينقص 1 *warn
+@pre_pub
+R Water filters of river sand = مرشحات الماء من رمل الأنهار | | ready
+R Reading habits of students = عادات القراءة عند الطلبة | No licence, no DOI = بلا ترخيص ولا DOI | 2 missing = ينقص 2 *warn
+R Rain and the quality of wells = المطر ونوعية مياه الآبار | No PDF yet = لا ملف PDF بعد | 1 missing = ينقص 1 *warn
+@file_doctor
+T 148 : files = ملفًا | 147 : open = تُفتح : ok | 1 : only a picture = صورة فقط : warn
+R Article 61 = البحث 61 | A scan without text: Google cannot read it = مسح بلا نص: لا يقرؤه Google | make text = حوّله *navy
+@issue_planner
+H Vol. 12, No. 3: goal 12 papers = المجلد 12، العدد 3: الهدف 12 بحثًا
+B Ready = جاهزة : 67 : ok
+R 8 papers ready = 8 بحوث جاهزة | | ready
+R 3 in copyediting = 3 في التحرير اللغوي | Due in 9 days = الموعد بعد 9 أيام | soon = قريبًا *navy
+@crossref_ready
+T 14 : articles = بحثًا | 13 : ready = جاهزًا : ok | 1 : would fail = سيفشل : warn
+R Article 9 = البحث 9 | No DOI is assigned = لم يُعيَّن له DOI | error = خطأ *bad
+R Article 11 = البحث 11 | No licence address = لا رابط للترخيص | advice = نصيحة *warn
+@iasj_export
+K +Issue = العدد | +Files = الملفات | >Package = الحزمة | -Upload = الرفع
+R Table of the articles = جدول البحوث | Arabic and English = بالعربية والإنكليزية | ready
+R 14 PDF files, named = 14 ملف PDF بأسمائها | | ready
+@archive_import
+H Volumes 1 to 5 from PDF files = المجلدات 1 إلى 5 من ملفات PDF
+T 62 : files = ملفًا | 60 : read = قُرئت : ok | 2 : to look at = للمراجعة : warn
+B Published = نُشرت : 97 : ok
+@archive_lists
+T 148 : published = منشورًا : ok | 93 : declined = مرفوضًا : navy
+R Water filters of river sand = مرشحات الماء من رمل الأنهار | Vol. 12, No. 2 = المجلد 12، العدد 2 | published = منشور *ok
+R A study of old roads = دراسة في الطرق القديمة | After review, 2025 = بعد التحكيم، 2025 | declined = مرفوض *navy
+@image_check
+T 12 : figures = شكلًا | 1 : pair alike = زوج متشابه : warn
+M Figure 3 = الشكل 3 | Sample A = العينة A | Figure 7 = الشكل 7 | Sample C = العينة C | 94% alike = تشابه 94% | Mirrored: ask the author = معكوس: اسأل المؤلف
+@special_issues
+P Water in dry lands = المياه في الأراضي الجافة | Call for papers. Closes by itself on 30 September. = دعوة لتقديم البحوث. تُغلق وحدها في 30 أيلول. | Guest editor: Lina Adel = المحررة الضيفة: لينا عادل | 7 papers so far = 7 بحوث حتى الآن
+@highlights
+H Highlights = أبرز النتائج
+Q 1. Sand filters took out 92% of the clay. = 1. أزالت مرشحات الرمل 92% من الطين.
+Q 2. They cost a third of other filters. = 2. كلفتها ثلث كلفة غيرها.
+Q 3. One filter serves a house for a year. = 3. يكفي المرشح بيتًا لمدة سنة.
+@transparency_card
+H How this article was reviewed = كيف حُكّم هذا البحث
+T 2 : reviewers = محكّمان : ok | 2 : rounds = جولتان | 75 : days = يومًا : gold
+R Competing interests = تضارب المصالح | | none = لا يوجد *ok
+R Data availability = إتاحة البيانات | | stated = مذكورة *ok
+@pdf_reader
+R Page 1 of 12 = الصفحة 1 من 12 | 100% | full screen = ملء الشاشة *navy
+P Water filters of river sand = مرشحات الماء من رمل الأنهار | The paper opens in its own page, with search inside the text. = يُفتح البحث في صفحته، مع بحث داخل النص. | Huda Karim = هدى كريم | 1
+@related_articles
+H On the same subject = في الموضوع نفسه
+R Rain and the quality of wells = المطر ونوعية مياه الآبار | Omar Salim = عمر سالم | 2025 *navy
+R Clay in the water of canals = الطين في مياه القنوات | Lina Adel = لينا عادل | 2024 *navy
+R Cheap filters for villages = مرشحات رخيصة للقرى | Huda Karim = هدى كريم | 2023 *navy
+@keyword_cloud
+B water quality = نوعية المياه : 100 : navy
+B sand filters = مرشحات الرمل : 74 : ok
+B villages = القرى : 52 : gold
+B rain = الأمطار : 38 : warn
+@citation_formats
+R APA | Or Vancouver, IEEE, Chicago = أو Vancouver وIEEE وChicago | style = النمط *navy
+Q Karim, H. (2026). Water filters of river sand. Sample Journal, 12(2), 1–12.
+A Copy = انسخ
+@reference_links
+H References = المصادر
+R 1. Salim (2024). Rain in the valley = 1. سالم (2024). المطر في الوادي | doi.org/10.5555/demo.1 | DOI *ok
+R 2. Adel (2023). Clay and water = 2. عادل (2023). الطين والماء | doi.org/10.5555/demo.2 | DOI *ok
+@public_metrics
+T 41% : accepted = نسبة القبول | 46 : days to review = يومًا للتحكيم : gold | 18 : to publish = يومًا للنشر : ok
+H Articles by year = البحوث حسب السنة
+C 2022:31 2023:38 2024:44 2025:52 2026:29
+
+@journal_report
+T 148 : articles = بحثًا | 139 : without a remark = بلا ملاحظة : ok | 9 : to look at = للمراجعة : warn
+R References = المصادر | 2 retracted ones = مصدران مسحوبان | look = راجع *warn
+R Reviews = التحكيم | | fine
+R Dates = التواريخ | | fine
+@checks
+G Similar text = التشابه:12:ok | References = المصادر:96:ok | Language = اللغة:84:warn
+R Figures = الأشكال | 12 looked at = فُحص 12 شكلًا | fine
+R Authors' record = سجل الباحثين | | fine
+@ref_check
+T 28 : references = مصدرًا | 25 : right = صحيحًا : ok | 3 : to look at = للمراجعة : warn
+R 7. Wrong year = 7. السنة خاطئة | 2019, not 2018 = 2019 وليس 2018 | correct = صحّح *navy
+R 14. Retracted = 14. مسحوب | With the notice = مع رابط الإشعار | retracted = مسحوب *bad
+@lang_check
+Q The results <s>shows</s> <u>show</u> a clear effect of the filter. = أظهرت النتائج <s>تأثير</s> <u>تأثيرًا</u> واضحًا للمرشح.
+R Grammar = النحو | Page 4 = الصفحة 4 | accept = اقبل *ok
+R Spelling = الإملاء | 6 words = 6 كلمات | show = اعرضها *navy
+@sim_check
+B Title = العنوان : 18 : ok
+B Abstract = الملخص : 22 : ok
+B Methods = الطريقة : 57 : warn
+B Results = النتائج : 9 : ok
+Q Closest: an article of 2024 in this journal = الأقرب: بحث من عام 2024 في هذه المجلة
+@tech_check
+R Names removed from the file = حُذفت الأسماء من الملف | | yes
+R Ethics approval = موافقة الأخلاقيات | | yes
+R Figures are clear = الأشكال واضحة | Figure 3 is too small = الشكل 3 صغير جدًا | no
+A Return it to the author = أعده إلى المؤلف
+@citation_integrity
+H Who is cited most in this paper = الأكثر ذكرًا في هذا البحث
+B The authors themselves = المؤلفون أنفسهم : 39 : warn
+B This journal = هذه المجلة : 14 : ok
+B Others = غيرهم : 47 : ok
+Q 11 of 28 references are the authors' own. You decide. = 11 من 28 مصدرًا للمؤلفين أنفسهم. القرار لك.
+@integrity_signals
+R Review finished in 9 minutes = تحكيم اكتمل في 9 دقائق | 12 pages = 12 صفحة | high = مرتفع *bad
+R Two accounts, one address = حسابان من عنوان واحد | Author and reviewer = مؤلف ومحكّم | high = مرتفع *bad
+R Free mail address = بريد مجاني | Of a proposed reviewer = لمحكّم مقترح | low = منخفض *navy
+@authors_record
+R Huda Karim = هدى كريم | 34 papers = 34 بحثًا | clear = سليم *ok
+R Omar Salim = عمر سالم | 12 papers = 12 بحثًا | clear = سليم *ok
+R Author 3 = المؤلف 3 | 1 retracted in 2022, with the reason = بحث سُحب عام 2022 مع السبب | look = راجع *warn
+@reference_style
+M As written = كما كُتب | Salim O, Rain in valley 2024 = Salim O, Rain in valley 2024 | Missing = الناقص | Volume and pages = المجلد والصفحات | APA 7 | Salim, O. (2024). Rain in the valley. Sample Journal, 8(1), 3–9.
+
+@chat_bot
+S me How long does the review take? = كم تستغرق مدة التحكيم؟
+S it About six weeks. You can follow your paper on your page. = نحو ستة أسابيع. ويمكنك متابعة بحثك من صفحتك.
+S me Is there a fee? = هل توجد رسوم؟
+S it Yes, after acceptance only. See “Fees”. = نعم، بعد القبول فقط. راجع صفحة «الرسوم».
+@sci_eval
+B The question is new = حداثة السؤال : 80 : ok
+B The method fits = ملاءمة الطريقة : 70 : ok
+B Results support the claims = النتائج تدعم الاستنتاج : 55 : warn
+Q Page 6: the sample is small for this claim. = الصفحة 6: العينة صغيرة لهذا الاستنتاج.
+@ai_keys
+T 4.20 $ : this month = هذا الشهر : ok | 20 $ : your limit = الحد الذي وضعته
+B Used = المستعمل : 21 : ok
+R Questions bot = بوت الاستفسارات | | 1.10 $ *navy
+R Pre-review = القراءة الأولية | | 3.10 $ *navy
+
+@insights
+H This paper needs you now = هذا البحث يحتاجك الآن
+R Write the decision = اكتب القرار | Both reviews are in = وصل التقييمان | now = الآن *bad
+R Checks = الفحوص | 7 of 7 = 7 من 7 | fine
+R Tasks = المهام | 2 open = مهمتان مفتوحتان | soon = قريبًا *navy
+@article_dates
+K +Received = استلام | +Revised = تعديل | +Accepted = قبول | +Published = نشر
+R Received = تاريخ الاستلام | 4 January 2026 = 4 كانون الثاني 2026 | change = عدّل *navy
+R Accepted = تاريخ القبول | 20 March 2026 = 20 آذار 2026 | change = عدّل *navy
+@accept_cert
+P Certificate of acceptance = شهادة قبول | The paper “Water filters of river sand” is accepted for publication = قُبل بحث «مرشحات الماء من رمل الأنهار» للنشر | Dr. Huda Karim = د. هدى كريم | 20 March 2026, with a code to verify it = 20 آذار 2026، مع رمز للتحقق
+@decision_draft
+R Reviewer A = المحكّم أ | Clear and useful = واضح ومفيد | small changes = تعديل بسيط *ok
+R Reviewer B = المحكّم ب | Add a second site = أضف موقعًا ثانيًا | small changes = تعديل بسيط *ok
+Q Dear Dr. Karim, the reviewers find your paper useful and ask for two changes… = الدكتورة هدى كريم، يرى المحكّمون أن بحثك مفيد ويطلبون تعديلين…
+@conflict_marks
+R Lina Adel = لينا عادل | No common papers = لا بحوث مشتركة | free = لا تعارض *ok
+R Sami Nabil = سامي نبيل | Same university as the author = من جامعة المؤلف نفسها | conflict = تعارض *bad
+R Rana Yusuf = رنا يوسف | Wrote with the author in 2023 = كتبت مع المؤلف عام 2023 | conflict = تعارض *bad
+@held_access
+Q Why can I not see the reviews of this paper? = لماذا لا أرى تقييمات هذا البحث؟
+R Reason = السبب | You are also its author = أنت أيضًا مؤلفه | found = عُرف *ok
+R Way out = الحل | Another editor takes it over = يتولاه محرر آخر | choose = اختر *navy
+@needs_attention
+T 3 : late reviews = تحكيمات متأخرة : warn | 2 : decisions due = قرارات جاهزة : bad | 1 : no answer = بلا رد : navy
+R Rain and the quality of wells = المطر ونوعية مياه الآبار | Review 6 days late = تحكيم متأخر 6 أيام | remind = ذكّر *navy
+R Reading habits of students = عادات القراءة عند الطلبة | Both reviews are in = وصل التقييمان | decide = قرّر *bad
+@incomplete_cleanup
+T 37 : never finished = لم تكتمل | 29 : older than a year = أقدم من سنة : warn
+R No title, no file = بلا عنوان ولا ملف | March 2024 = آذار 2024 | delete = احذف *bad
+R Files uploaded = فيه ملفات | 3 days ago = قبل 3 أيام | keep = أبقه *ok
+@editorial_reports
+H Papers received = البحوث المستلمة
+C Jan:12 Feb:18 Mar:25 Apr:21 May:30 Jun:27 = ك2 شباط آذار نيسان أيار حزيران
+T 41% : accepted = قُبلت : ok | 46 : days to decide = يومًا للقرار : gold
+@editor_digest
+S it Good morning, Omar. Three things wait for you today. = صباح الخير يا عمر. ثلاثة أمور تنتظرك اليوم.
+R 1 decision is due = قرار جاهز | | open = افتح *navy
+R 2 reviews are late = تحكيمان متأخران | | open = افتح *navy
+@eic_report
+H June 2026 = حزيران 2026
+T 27 : received = استُلمت | 9 : accepted = قُبلت : ok | 14 : published = نُشرت : gold
+R Longest wait = أطول انتظار | 71 days, article 88 = 71 يومًا، البحث 88 | look = راجع *warn
+@submission_tasks
+R Ask for a clearer Figure 3 = اطلب الشكل 3 أوضح | Omar Salim = عمر سالم | done
+R Copyediting = التحرير اللغوي | Rana Yusuf = رنا يوسف | 5 days = 5 أيام *navy
+R Final PDF = ملف PDF النهائي | Lina Adel = لينا عادل | 12 days = 12 يومًا *navy
+@review_response
+M Comment 1 = الملاحظة 1 | Add a second site = أضف موقعًا ثانيًا | Comment 2 = الملاحظة 2 | Explain Table 3 = اشرح الجدول 3 | Answers = الردود | Added on page 5. Table 3 explained on page 8. = أُضيف في الصفحة 5. وشُرح الجدول 3 في الصفحة 8.
+@journal_transfer
+M First journal = المجلة الأولى | Article 88 = البحث 88 | With it = ومعه | 4 files, 2 reviews = 4 ملفات وتقييمان | Second journal = المجلة الثانية | Goes on from where it was = يكمل من حيث وصل
+@cope_notices
+Q Retracted article. The notice of 12 May 2026 gives the reason. = بحث مسحوب. إشعار 12 أيار 2026 يذكر السبب.
+R On the article page = في صفحة البحث | | shown = ظاهر *ok
+R In the issue and in search = في العدد وفي البحث | | shown = ظاهر *ok
+R At Crossref = لدى Crossref | | sent = أُرسل *ok
+@ai_declaration
+H Did you use AI tools? = هل استعملت أدوات الذكاء الاصطناعي؟
+R No = لا | | –  = – *navy
+R Yes = نعم | To improve the language = لتحسين اللغة | chosen = مختار *ok
+Q “The authors used an AI tool to improve the language and checked the text.” = «استعمل المؤلفون أداة ذكاء اصطناعي لتحسين اللغة وراجعوا النص.»
+@bilingual_meta
+B Arabic titles = العناوين العربية : 100 : ok
+B English titles = العناوين الإنكليزية : 92 : ok
+B Arabic abstracts = الملخصات العربية : 71 : warn
+R Article 61 = البحث 61 | A translation is proposed = تُقترح له ترجمة | look = راجعها *navy
+@board_history
+R Huda Karim = هدى كريم | Editor-in-chief = رئيسة التحرير | 2022–2026 *ok
+R Sami Nabil = سامي نبيل | Editor-in-chief = رئيس التحرير | 2017–2021 *navy
+R Rana Yusuf = رنا يوسف | Section editor = محررة قسم | 2019–2024 *navy
+
+@reviewer_finder
+R Lina Adel = لينا عادل | 6 papers on water filters = 6 بحوث عن مرشحات الماء | 94% *ok
+R Rana Yusuf = رنا يوسف | 3 papers on rural water = 3 بحوث عن مياه القرى | 81% *ok
+R Sami Nabil = سامي نبيل | Works with the author = يعمل مع المؤلف | conflict = تعارض *bad
+@alt_reviewers
+K +Invited = دُعي | +7 days = 7 أيام | >Next one = البديل | -Review = تقييم
+R Sami Nabil = سامي نبيل | No answer = بلا رد | withdrawn = أُلغيت *navy
+R Lina Adel = لينا عادل | Invited by itself = دُعيت تلقائيًا | invited = دُعيت *ok
+@reviewer_avail
+R Lina Adel = لينا عادل | Up to 2 papers at a time = حتى بحثين معًا | free = متاحة *ok
+R Rana Yusuf = رنا يوسف | Away until 1 September = غائبة حتى 1 أيلول | away = غائبة *warn
+R Omar Salim = عمر سالم | Has 3 papers now = لديه 3 بحوث الآن | full = مكتمل *navy
+@reviewer_stats
+T 86% : on time = في الموعد : ok | 19 : days each = يومًا لكل تقييم
+B Lina Adel = لينا عادل : 100 : ok
+B Omar Salim = عمر سالم : 88 : ok
+B Rana Yusuf = رنا يوسف : 67 : warn
+@reviewer_cert
+P Certificate of thanks = شهادة شكر | For a careful review completed for the journal in 2026 = لتحكيم دقيق أُنجز للمجلة عام 2026 | Dr. Lina Adel = د. لينا عادل | Signed by the editor-in-chief, with a code = بتوقيع رئيسة التحرير، مع رمز
+@reviewer_recognition
+H Thank you to our reviewers of 2025 = شكرًا لمحكّمي المجلة عام 2025
+R Lina Adel = لينا عادل | Hill University = جامعة التل | 5 reviews = 5 تقييمات *gold
+R Omar Salim = عمر سالم | River College = كلية النهر | 4 reviews = 4 تقييمات *gold
+A Become a reviewer = كن محكّمًا
+@reviewer_history
+K +Round 1 = الجولة 1 | >Round 2 = الجولة 2
+Q Your review of 2 February: “Add a second site and explain Table 3.” = تقييمك في 2 شباط: «أضف موقعًا ثانيًا واشرح الجدول 3.»
+R The author's answer = رد المؤلف | Page 5 and page 8 = الصفحتان 5 و8 | new = جديد *ok
+
+@coauthor_confirm
+R Huda Karim = هدى كريم | Submitted the paper = قدّمت البحث | author = مؤلفة *ok
+R Omar Salim = عمر سالم | Confirmed on 5 January = أكّد في 5 كانون الثاني | confirmed = أكّد *ok
+R Rana Yusuf = رنا يوسف | A mail was sent = أُرسل إليها بريد | waiting = بانتظارها *warn
+@author_tracking
+K +Received = استُلم | +Review = التحكيم | >Revision = التعديل | -Decision = القرار
+R Send the revised paper = أرسل البحث المعدّل | By 14 March = حتى 14 آذار | your step = دورك *bad
+Q Days so far: 48. The journal needs about 70. = مضى 48 يومًا. والمجلة تحتاج نحو 70.
+@arabic_search
+Q المكتبة = المكتبة
+R مكتبه المدرسه | | found = وُجدت *ok
+R المَكتبة العامّة | | found = وُجدت *ok
+R مكتبات القرى | | found = وُجدت *ok
+@ror_lookup
+Q Coastal Un… = جامعة السا…
+R Coastal University = جامعة الساحل | Port City = مدينة الميناء | ROR *ok
+R Coastal University of Arts = جامعة الساحل للفنون | Port City = مدينة الميناء | ROR *navy
+@accessibility
+R Text size = حجم النص | 125% | larger = أكبر *navy
+R High contrast = تباين عالٍ | | on
+R Reading guide = دليل القراءة | | on
+R Underlined links = تسطير الروابط | | off
+@privacy_tools
+H What the journal knows of you = ما تعرفه المجلة عنك
+R Name, mail, affiliation = الاسم والبريد والانتماء | | see = اعرضها *navy
+R All of it in one file = كلها في ملف واحد | | download = نزّلها *ok
+R Ask for deletion = اطلب الحذف | The journal answers = تجيبك المجلة | ask = اطلب *warn
+@ui_translation
+B Translated = المترجم : 98 : ok
+R Save and continue | حفظ ومتابعة | right = صحيحة *ok
+R Galley | ملف النشر | corrected = صُحّحت *ok
+R Masthead | | translate = ترجمها *warn
+
+@dup_accounts
+H 2 accounts of one person = حسابان لشخص واحد
+M Sara Nasser = سارة ناصر | Since 2019 = منذ 2019 | S. Nasser = س. ناصر | Since 2023 = منذ 2023 | Sara Nasser = سارة ناصر | 4 papers, 2 reviews kept = بقيت 4 بحوث وتقييمان
+@user_invite
+K +Invited = دعوة | >Accepts = قبول | -Own data = بياناته | -Ready = جاهز
+R Lina Adel = لينا عادل | As a reviewer = بصفة محكّمة | sent = أُرسلت *ok
+Q She fills in her name and password herself. = تكتب اسمها وكلمة مرورها بنفسها.
+@social_login
+R Continue with Google = المتابعة بحساب Google | | sign in = دخول *navy
+R Continue with ORCID = المتابعة بحساب ORCID | | sign in = دخول *ok
+Q The first time, we send a mail to confirm that the account is yours. = في المرة الأولى نرسل بريدًا للتأكد من أن الحساب لك.
+@mail_look
+P Invitation to review = دعوة إلى تحكيم بحث | Dear Dr. Adel, we ask for your opinion of this paper by 16 January. = الدكتورة لينا عادل، نرجو رأيك في هذا البحث قبل 16 كانون الثاني. | See the paper and answer = اطّلع على البحث وأجب | Sample Journal = المجلة النموذجية
+@login_as
+Q You see the journal as Rana Yusuf does = ترى المجلة كما تراها رنا يوسف
+R Passwords and mail = كلمة المرور والبريد | | closed = مغلقة *navy
+R Time left = الوقت المتبقي | | 14 min = 14 دقيقة *warn
+R Written in the log = مكتوب في السجل | | yes
+
+@mail_test
+S me Send a trial mail = أرسل رسالة اختبار
+S it It failed: the server refused the password. = فشل الإرسال: رفض الخادم كلمة المرور.
+R What to do = ما العمل | Write the password of the mail box again = أعد كتابة كلمة مرور البريد | repair = أصلح *navy
+@newsletter
+T 524 : subscribers = مشتركًا | 498 : confirmed = أكّدوا بريدهم : ok
+B Sent, 50 at a time = أُرسلت، 50 في كل دفعة : 60 : navy
+Q New issue: Vol. 12, No. 2, with 14 articles. = عدد جديد: المجلد 12، العدد 2، وفيه 14 بحثًا.
+@telegram_notify
+S it New invitation: review of “Rain and the quality of wells”, due 16 January. = دعوة جديدة: تحكيم «المطر ونوعية مياه الآبار»، الموعد 16 كانون الثاني.
+S it Your paper was accepted. Congratulations! = قُبل بحثك. مبارك!
+@whatsapp_notify
+S it Sample Journal: your review is due in 3 days. = المجلة النموذجية: بقي على موعد تقييمك 3 أيام.
+S me Thank you, tomorrow = شكرًا، غدًا
+
+@fees_invoices
+T 1,450 $ : paid = مدفوع : ok | 300 $ : due = مستحق : warn
+R Invoice 2026-014 = الفاتورة 2026-014 | Water filters of river sand = مرشحات الماء من رمل الأنهار | paid = دُفعت *ok
+R Invoice 2026-015 = الفاتورة 2026-015 | Reading habits of students = عادات القراءة عند الطلبة | due = مستحقة *warn

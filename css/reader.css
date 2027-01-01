@@ -1,0 +1,86 @@
+/* Mini Manager: the PDF reader in the article page. --c and --a are set by js/reader.js from the colours of the theme. */
+/* a journal may bring a stylesheet with «p, span, li, div { color: … !important }». What the text inside the reader looks like is ours: first the
+   colour of the part it stands in for everything, by a rule that is stronger than bare names and weaker than any class; every colour below then holds. */
+:where(.miniPal) :is(p,span,li,div,b,strong,i,output,small,label,ul):not(z):not(z){color:inherit!important}
+.miniPal{--c:#1b3a5c;--a:#3f6fb5;--soft:#eef3fa;--ln:#d9e1ec;color:#24334a!important;line-height:1.45;text-align:start;box-sizing:border-box;font-size:16px}
+.miniPal *,.miniPal ::before{box-sizing:border-box}
+.miniPal [hidden]{display:none!important}
+.miniPal svg{flex:none;display:block}
+.miniPdf{margin:28px 0!important;padding:0!important;clear:none;border:0;background:none!important}
+.miniPdf__card{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 22px;background:#fff linear-gradient(100deg,#fff 40%,var(--soft))!important;border:1px solid var(--ln);border-inline-start:4px solid var(--a);border-radius:12px;box-shadow:0 6px 20px rgba(20,35,70,.07)}
+.miniPdf__ico{flex:none;width:54px;height:54px;border-radius:12px;background:var(--c)!important;color:#fff!important;display:grid;place-items:center}
+.miniPdf__t{flex:1 1 11rem;min-width:0}
+.miniPdf__t strong{display:block;font-weight:700;font-size:19px;line-height:1.3;color:var(--c)!important}
+.miniPdf__t span{display:block;margin-top:3px;font-size:14px;color:#56647a!important}
+.miniPdf__b{flex-wrap:wrap;max-width:100%;display:flex;gap:9px;flex:0 1 auto}
+.miniPal a.miniPdf__btn,.miniPal button.miniPdf__btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:auto;height:42px;min-height:0;margin:0;padding:0 16px;border:1px solid #aebbd6;border-radius:8px;background:#fff!important;box-shadow:none;color:var(--c)!important;font:inherit;font-weight:700;font-size:15px;line-height:1;white-space:nowrap;text-decoration:none;text-transform:none;letter-spacing:0;cursor:pointer}
+.miniPal a.miniPdf__btn--1{background:var(--c)!important;border-color:var(--c)!important;color:#fff!important}
+.miniPal .miniPdf__btn:hover{border-color:var(--c)!important;box-shadow:0 2px 8px rgba(20,35,70,.18);text-decoration:none}
+.miniPal :is(a,button,input):focus-visible{outline:3px solid var(--a);outline-offset:2px}
+
+/* the opened reader */
+.miniPdf__ro{position:relative;z-index:2;display:flex;flex-direction:column;overflow:hidden;background:#fff!important;border:1px solid var(--ln);border-radius:12px;box-shadow:0 10px 32px rgba(20,35,70,.14)}
+.miniPdf__bar{display:flex;flex:none;align-items:center;gap:6px;padding:8px 10px;background:var(--c)!important;color:#fff!important;font-size:15px}
+.miniPdf__bar .miniPdf__i{display:grid;flex:none;place-items:center;width:36px;height:36px;min-width:0;min-height:0;margin:0;padding:0;border:0;border-radius:7px;background:transparent!important;box-shadow:none;color:#fff!important;cursor:pointer}
+.miniPdf__bar .miniPdf__i:hover,.miniPdf__bar .miniPdf__i[aria-pressed=true]{background:rgba(255,255,255,.2)!important}
+.miniPdf__bar .miniPdf__i:disabled{opacity:.4!important;cursor:default;background:none!important}
+.miniPdf__bar :is(a,button,input):focus-visible{outline-color:#fff;outline-offset:-2px}
+.miniPdf__sep{flex:none;width:1px;height:22px;margin:0 3px;background:rgba(255,255,255,.28)!important}
+.miniPdf__pg{display:flex;align-items:center;gap:5px;white-space:nowrap}
+.miniPdf__bar input{width:3.2em;height:30px;min-width:0;margin:0;padding:0 4px;border:0;border-radius:6px;background:rgba(255,255,255,.2)!important;box-shadow:none;color:#fff!important;font:inherit;font-weight:700;text-align:center}
+.miniPdf__z{min-width:3.2em;text-align:center}
+.miniPdf__g{display:flex;align-items:center;gap:8px;margin-inline-start:auto}
+.miniPal .miniPdf__bar .miniPdf__btn{height:36px;padding:0 13px;border-color:#fff!important}
+.miniPal .miniPdf__bar .miniPdf__btn--2{background:transparent!important;border-color:rgba(255,255,255,.5)!important;color:#fff!important}
+.miniPdf__tt{display:none;min-width:0;overflow:hidden;font-weight:700;text-overflow:ellipsis;white-space:nowrap}
+.miniPdf__prog{flex:none;height:3px;background:#dbe2f0!important;direction:inherit}
+.miniPdf__prog i{display:block;width:0;height:3px;background:var(--a)!important}
+.miniPdf__find{display:flex;flex:none;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--ln);background:#f6f8fc!important}
+.miniPdf__find input{flex:1 1 8rem;width:auto;min-width:0;max-width:22rem;height:36px;margin:0;padding:0 10px;border:1px solid #aebbd6;border-radius:7px;background:#fff!important;color:#1d2a3f!important;font:inherit;font-size:16px}
+.miniPdf__find button{display:grid;flex:none;place-items:center;width:36px;height:36px;margin:0;padding:0;border:1px solid #aebbd6;border-radius:7px;background:#fff!important;color:var(--c)!important;cursor:pointer}
+.miniPdf__find output{font-size:14px;color:#56647a!important}
+.miniPdf__bd{display:flex;flex:1;min-height:0;background:#e8ecf3!important}
+.miniPdf__sd{flex:none;width:168px;padding:14px 0;overflow:auto;border-inline-end:1px solid var(--ln);background:#fff!important;text-align:center}
+.miniPdf__sd button{display:block;width:auto;height:auto;margin:0 auto 11px;padding:4px;border:0;border-radius:5px;background:none!important;box-shadow:none;color:#56647a!important;font:inherit;font-size:13px;cursor:pointer}
+.miniPdf__sd canvas,.miniPdf__sd i{display:block;width:100px;margin:0 auto 3px;border:1px solid #cfd7e6;border-radius:3px;background:#fff!important}
+.miniPdf__sd [aria-current=true]{color:var(--c)!important;font-weight:700}
+.miniPdf__sd [aria-current=true] :is(canvas,i){outline:3px solid var(--a)}
+.miniPdf__ps{position:relative;flex:1;min-width:0;padding:18px 12px 0;overflow:auto;overscroll-behavior:auto;direction:ltr;-webkit-overflow-scrolling:touch}
+.miniPdf__p{position:relative;margin:0 auto 18px;background:#fff!important;box-shadow:0 2px 12px rgba(20,30,60,.2)}
+.miniPdf__p canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+.miniPdf__p a{position:absolute;display:block}
+.miniPdf__p a:hover{background:rgba(63,111,181,.14)!important}
+.miniPdf__m{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;text-align:center;direction:inherit}
+.miniPdf__m p{margin:0}
+.miniPdf__m p i{display:block;width:34px;height:34px;margin:0 auto 12px;border:3px solid #c5d0e2;border-top-color:var(--a);border-radius:50%;animation:miniPdf 1s linear infinite}
+@keyframes miniPdf{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){.miniPdf__m p i{animation:none}}
+/* text over the picture of the page: to select, copy and search */
+.miniPdf__x{position:absolute;inset:0;overflow:clip;opacity:1!important;line-height:1;text-align:initial;text-size-adjust:none;-webkit-text-size-adjust:none;forced-color-adjust:none;transform-origin:0 0;--min-font-size:1;--text-scale-factor:calc(var(--total-scale-factor)*var(--min-font-size));--min-font-size-inv:calc(1/var(--min-font-size))}
+.miniPdf__x :is(span,br){position:absolute;margin:0;padding:0;color:transparent!important;white-space:pre;cursor:text;transform-origin:0 0}
+.miniPdf__x>:not(.markedContent),.miniPdf__x .markedContent span:not(.markedContent){z-index:1;--font-height:0;--scale-x:1;--rotate:0deg;font-size:calc(var(--text-scale-factor)*var(--font-height));transform:rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv))}
+.miniPdf__x .markedContent{display:contents}
+.miniPdf__x mark{position:static;margin:0;padding:0;border-radius:2px;background:rgba(255,214,10,.45)!important;color:transparent!important;font:inherit}
+.miniPdf__x mark.on{background:rgba(255,120,0,.55)!important}
+.miniPdf__x ::selection{background:rgba(0,90,220,.28)!important}
+
+.miniPal .miniPdf__x.miniPdf__x :is(span,br,mark){color:transparent!important;-webkit-text-fill-color:transparent!important;border:0!important;box-shadow:none!important;text-shadow:none!important;text-decoration:none!important;letter-spacing:normal!important;word-spacing:normal!important;text-transform:none!important;text-indent:0!important;margin:0!important;padding:0!important;max-width:none!important}
+.miniPal .miniPdf__x.miniPdf__x span{background:none!important}
+
+/* full screen */
+.miniPdf__ro.is-full{position:fixed!important;inset:0!important;z-index:2147483000;width:auto!important;height:auto!important;margin:0!important;border:0;border-radius:0}
+.is-full .miniPdf__tt{display:block}
+html.miniPdf-lock,html.miniPdf-lock body{overflow:hidden!important}
+.is-narrow .miniPdf__sep{display:none}
+.miniPal.is-narrow .miniPdf__bar .miniPdf__btn{width:36px;padding:0;font-size:0;gap:0}
+.is-phone .miniPdf__tt{flex:1;padding-inline-start:4px}
+.is-phone .miniPdf__ps{padding:8px 6px 0}
+.is-phone .miniPdf__p{margin-bottom:8px}
+.miniPdf__foot{justify-content:space-between;padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}
+
+/* the theme of OJS: rows run to the edge of its columns */
+.obj_article_details .main_entry>.miniPdf{margin-inline:20px!important}
+@media(max-width:600px){.miniPdf__card{padding:18px 16px;gap:14px}.miniPdf__b{flex-wrap:wrap;max-width:100%;flex:1 1 100%}.miniPal .miniPdf__b .miniPdf__btn{flex:1;height:46px;padding:0 8px}.miniPdf__t strong{font-size:18px}}
+@media print{.miniPdf{display:none}}
+
+.miniPdf__ro.is-full .miniPdf__ps{overscroll-behavior:contain}

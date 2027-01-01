@@ -1,0 +1,42 @@
+/* Mini Manager: the accessibility button, its panel, and what each option does. --k is the colour of the journal. */
+.miniAxSkip{position:absolute;top:-60px;inset-inline-start:8px;z-index:100000;background:#0b2545;color:#fff!important;padding:10px 16px;border-radius:0 0 6px 6px;font-weight:600;text-decoration:none}
+.miniAxSkip:focus{top:0;outline:3px solid #ffbf47}
+html.miniAx-fix :is(a,button,input,select,textarea,[tabindex],summary):focus-visible{outline:3px solid #ffbf47!important;outline-offset:2px!important;box-shadow:0 0 0 5px #0b2545!important}html.miniAx-fix [tabindex="-1"]:focus-visible{outline:0!important;box-shadow:none!important}
+.miniAxBtn{position:fixed;bottom:88px;z-index:99990;width:52px;height:52px;border-radius:50%;border:2px solid #fff;background:var(--k,#0b4f9c);color:#fff!important;box-shadow:0 3px 12px rgba(0,0,0,.3);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.miniAxBtn--right{right:16px}.miniAxBtn--left{left:16px}
+.miniAxBtn:hover{filter:brightness(.85)}
+.miniAxP{position:fixed;bottom:150px;z-index:99991;width:300px;max-width:calc(100vw - 32px);background:#fff;color:#1a1a1a;border:1px solid #c9d1dd;border-radius:10px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:12px 14px;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+.miniAxP--right{right:16px}.miniAxP--left{left:16px}
+.miniAxP[hidden]{display:none}
+.miniAxP__hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.miniAxP__t{font-size:16px!important;margin:0!important;color:#0b2545!important;font-weight:700}
+.miniAxP__x{border:0;background:transparent;font-size:24px;line-height:1;cursor:pointer;color:#333;padding:2px 8px}
+.miniAxP__size{display:flex;align-items:center;gap:6px;margin-bottom:10px}
+.miniAxP__size span{flex:1}
+.miniAxP__b{min-width:42px;height:36px;border:1px solid #9aa7b8;border-radius:6px;background:#f4f6f9;cursor:pointer;font-weight:700;color:#0b2545}
+.miniAxP__z{min-width:48px;text-align:center;font-weight:600}
+.miniAxP__grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.miniAxP__tg{min-height:40px;border:1px solid #9aa7b8;border-radius:6px;background:#f4f6f9;cursor:pointer;color:#0b2545;font-size:14px;padding:4px 6px}
+.miniAxP__tg[aria-pressed=true]{background:var(--k,#0b4f9c);color:#fff!important;border-color:var(--k,#0b4f9c)}
+.miniAxP__ft{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:8px}
+.miniAxP__reset{border:1px solid #b3261e;color:#b3261e;background:#fff;border-radius:6px;padding:5px 12px;cursor:pointer}
+.miniAxP__st{font-size:14px;color:var(--k,#0b4f9c)!important;text-decoration:underline}
+html.miniAx-contrast body{background:#fff!important;color:#000!important}
+html.miniAx-contrast body :where(*:not(.miniAxBtn,.miniAxBtn *,.miniAxP,.miniAxSkip,.miniAxGuide,.miniAxP__tg[aria-pressed=true],.miniPdf,.miniPdf *,.miniPdf__ro,.miniPdf__ro *)){color:#000!important;background-color:transparent!important;background-image:none!important;border-color:#000!important;text-shadow:none!important;box-shadow:none!important}
+/* what lies over the page keeps a ground of its own */
+html.miniAx-contrast body :is(nav ul ul,.pkp_site_nav_menu,[role=dialog],dialog,[role=menu],[role=listbox],.dropdown-menu,.modal-content,.miniRor):not(.miniPdf__ro,.miniPdf__ro *){background-color:#fff!important;outline:1px solid #000}
+html.miniAx-contrast body a:not(#miniAxNone,.miniAxSkip,.miniPdf a,.miniPdf__ro a),html.miniAx-contrast body a:not(#miniAxNone,.miniAxSkip,.miniPdf a,.miniPdf__ro a) *{color:#0000c8!important;text-decoration:underline!important}
+html.miniAx-contrast .miniAxP{background:#fff!important;border:2px solid #000!important}
+html.miniAx-contrast img{filter:contrast(1.1)}
+html.miniAx-spacing body *:not(.miniAxP):not(.miniAxP *):not(.miniPdf__ro,.miniPdf__ro *){line-height:1.8!important;letter-spacing:.06em;word-spacing:.12em}
+html.miniAx-spacing body[dir=rtl] *,html[dir=rtl].miniAx-spacing body *,html.miniAx-spacing body :is([dir=rtl],[dir=rtl] *,:lang(ar)){letter-spacing:0!important}
+html.miniAx-spacing p{margin-bottom:1.4em!important}
+html.miniAx-links a:not(.miniAxSkip){text-decoration:underline!important;text-underline-offset:3px}
+html.miniAx-motion *,html.miniAx-motion *::before,html.miniAx-motion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.miniAxGuide{position:fixed;left:0;right:0;height:36px;pointer-events:none;z-index:99980;border-top:2px solid #ffbf47;border-bottom:2px solid #ffbf47;background:rgba(255,191,71,.12)}
+@media print{.miniAxBtn,.miniAxP,.miniAxGuide,.miniAxSkip{display:none!important}}
+/* larger letters in the default theme, whose parts are as wide as so many letters: they stay within the window */
+html.miniAx-big :is(.pkp_structure_content,.pkp_head_wrapper,.pkp_site_name_wrapper,.pkp_site_name,.pkp_navigation_primary_wrapper,.pkp_navigation_user_wrapper,.pkp_navigation_user,.pkp_structure_main,.pkp_structure_footer,.pkp_footer_content){max-width:100%;box-sizing:border-box}
+/* and in themes made with Bootstrap, whose column is as wide as so many px */
+html.miniAx-big .container{max-width:100%}
+@media(min-width:992px){html.miniAx-big .pkp_navigation_user{left:0;right:0}html.miniAx-big .pkp_structure_content:has(>.pkp_structure_sidebar){display:flex}html.miniAx-big .pkp_structure_content>.pkp_structure_main{min-width:0;flex:1 1 auto}html.miniAx-big .pkp_structure_content>.pkp_structure_main::after{left:auto;right:auto;inset-inline-end:0}html.miniAx-big .pkp_structure_content>.pkp_structure_sidebar{flex:0 0 auto}}
